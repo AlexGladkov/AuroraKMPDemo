@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=tech.mobiledeveloper.auroraApp
+Exec=/usr/bin/tech.mobiledeveloper.auroraApp
+Name=Template
+Name[ru]=Шаблон
+
+[X-Application]
+Permissions=
+OrganizationName=tech.mobiledeveloper
+ApplicationName=auroraApp
+ExecDBus=/usr/bin/tech.mobiledeveloper.auroraApp
